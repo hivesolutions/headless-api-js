@@ -98,7 +98,7 @@ Before committing, ensure that the following operations items check:
 - [ ] CHANGELOG.md is updated in [Unreleased] section
 - [ ] types/base.d.ts and README.md cover any new or changed method and option
 - [ ] No debugging print statements or commented-out code
-- [ ] CRLF line endings are preserved
+- [ ] LF line endings are preserved
 
 ## New Release
 
