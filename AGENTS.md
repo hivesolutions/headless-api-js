@@ -18,7 +18,7 @@ Always format the code before committing using, making sure that the JavaScript 
 npm run pretty
 ```
 
-The formatting rules are defined in `.prettierrc.cjs` (via `prettier-config-hive`) and `.eslintrc.cjs` (via `eslint-config-hive`), with `types/.eslintrc.cjs` (via `typescript-eslint`) for the TypeScript declarations.
+The formatting rules are defined in `.prettierrc.cjs` (via `prettier-config-hive`) and `eslint.config.js` (via `eslint-config-hive`), with `typescript-eslint` for the TypeScript declarations.
 
 ## Testing
 
@@ -37,7 +37,7 @@ The tests ([Mocha](https://mochajs.org)) live in `test/` as CommonJS files (eg: 
 - Always update `CHANGELOG.md` according to semantic versioning, mentioning your changes in the unreleased section.
 - Write commit messages using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 - Never bump the internal package version in `package.json`. This is handled automatically by the release process.
-- JavaScript, TypeScript, JSON and YAML files use CRLF as the line ending, Markdown files use LF.
+- Every file uses LF as the line ending.
 - The implementation should be done in JavaScript (ES modules) compatible with the Node.js versions (16 to 26) and the Bun versions (1.1 to 1.4) tested by the CI, and with the browsers (through the UMD build).
 - The style should respect the `prettier` and `eslint` formatting rules defined in the project configuration.
 - The implementation should be done in a way that is compatible with the existing codebase.

@@ -58,22 +58,20 @@
         "@rollup/plugin-babel": "^6.0.4",
         "@rollup/plugin-commonjs": "^25.0.7",
         "@rollup/plugin-node-resolve": "^15.2.3",
-        "@typescript-eslint/eslint-plugin": "^7.1.1",
-        "@typescript-eslint/parser": "^7.1.1",
         "dotenv": "^16.4.5",
-        "eslint": "^8.57.0",
-        "eslint-config-hive": "^0.6.0",
-        "eslint-plugin-n": "^16.6.2",
+        "eslint": "^9.39.2",
+        "eslint-config-hive": "^0.7.1",
         "jsdoc": "^4.0.2",
         "minami": "^1.2.3",
         "mocha": "^10.3.0",
         "mocha-cli": "^1.0.1",
-        "npm-check-updates": "^16.14.15",
+        "npm-check-updates": "^23.1.0",
         "prettier": "^3.2.5",
-        "prettier-config-hive": "^0.1.7",
+        "prettier-config-hive": "^0.1.8",
         "rollup": "^4.12.1",
         "rollup-plugin-node-polyfills": "^0.2.1",
         "sort-package-json": "^2.8.0",
-        "typescript": "^5.4.2"
+        "typescript": "^5.4.2",
+        "typescript-eslint": "^8.51.0"
     }
 }
