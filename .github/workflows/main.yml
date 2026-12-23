@@ -26,6 +26,7 @@ jobs:
         run: npm run build
 
       - name: Check linting
+        if: matrix.node-version == '26'
         run: npm run lint
 
       - name: Run tests
